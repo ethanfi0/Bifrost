@@ -1,0 +1,13 @@
+{
+  "code": 20,
+  "nom": "3.3",
+  "url": "https://github.com/ethanfi0/Bifrost/raw/d28ac2001ae0f6ff594543f05c61b8b67ca1f1a3/Bifrost.apk",
+  "sha256": "88f7f134ea7ece62ade77e498cf858fa23df719578ed1de35ca16851b30be5fc",
+  "taille": 54933130,
+  "notes": [
+    "Chaque jeu garde son mode et son ventilateur, remis tout seuls au lancement",
+    "Tes jeux se classent en « À faire », « En cours » et « Terminés », avec une note sur cinq",
+    "Profils : chacun ses favoris, son temps de jeu, ses collections et son thème",
+    "Bifrost se met à jour tout seul depuis GitHub"
+  ]
+}
