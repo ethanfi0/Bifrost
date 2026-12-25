@@ -1,5 +1,12 @@
 # Nouveautés
 
+## 3.4
+
+- Clips : « Filmer » dans le menu PS enregistre ta partie en vidéo, avec le son du jeu
+- Galerie : un nouvel onglet pour tes captures et tes clips
+- Musique : tes fichiers, Spotify ou Deezer, avec les commandes dans le menu PS
+- Écran de veille : tes captures et tes jeux défilent avec l'heure
+
 ## 3.3
 
 - Chaque jeu garde son mode et son ventilateur, remis tout seuls au lancement
