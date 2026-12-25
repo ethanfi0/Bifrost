@@ -1,5 +1,15 @@
 # Nouveautés
 
+## 4.4
+
+- Les jeux ajoutés à la carte SD ou à la mémoire apparaissent tout seuls
+- Corrigé : la sélection qui disparaissait après « Mon avancement » dans les options d'un jeu
+- Corrigé : le menu qui continuait à défiler tout seul après un lancement
+- Les jaquettes de l'onglet Jeux sont chargées avant d'arriver à l'écran
+- La mise à jour attend que tu ne touches plus la manette pour se proposer
+- Les rappels de boutons restent lisibles partout, et on peut les toucher du doigt
+- Titres trop longs, recherche, bilan et page « Régler la Thor » remis au propre
+
 ## 4.3
 
 - Menu rapide redessiné : de vraies icônes en haut, le volume juste en dessous
