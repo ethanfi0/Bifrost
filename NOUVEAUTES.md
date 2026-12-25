@@ -1,5 +1,11 @@
 # Nouveautés
 
+## 4.0
+
+- Ton téléphone devient la télécommande : manette, souris et clavier, sans rien installer
+- Lance tes jeux depuis le téléphone, et récupère tes captures et tes clips
+- Envoie des jeux, de la musique ou une jaquette du téléphone vers la Thor
+
 ## 3.4
 
 - Clips : « Filmer » dans le menu PS enregistre ta partie en vidéo, avec le son du jeu

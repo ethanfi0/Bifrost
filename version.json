@@ -1,13 +1,12 @@
 {
-  "code": 21,
-  "nom": "3.4",
-  "url": "https://github.com/ethanfi0/Bifrost/raw/e16d6db3e43b1135e0694d6753117d871d2323dd/Bifrost.apk",
-  "sha256": "1657e061695fb571b0868882045a5ddb050b7ab12db28f7c7790f2602f781a88",
-  "taille": 54957772,
+  "code": 22,
+  "nom": "4.0",
+  "url": "https://github.com/ethanfi0/Bifrost/raw/3356fb38e7a42936498c5fefd8e7c4d8a1c3d248/Bifrost.apk",
+  "sha256": "6f0c77f920394a48f2d9e5b9de607c67f100686f6053ead79544cf3e07ad6d40",
+  "taille": 54990744,
   "notes": [
-    "Clips : « Filmer » dans le menu PS enregistre ta partie en vidéo, avec le son du jeu",
-    "Galerie : un nouvel onglet pour tes captures et tes clips",
-    "Musique : tes fichiers, Spotify ou Deezer, avec les commandes dans le menu PS",
-    "Écran de veille : tes captures et tes jeux défilent avec l'heure"
+    "Ton téléphone devient la télécommande : manette, souris et clavier, sans rien installer",
+    "Lance tes jeux depuis le téléphone, et récupère tes captures et tes clips",
+    "Envoie des jeux, de la musique ou une jaquette du téléphone vers la Thor"
   ]
 }
