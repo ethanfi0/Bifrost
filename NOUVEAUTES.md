@@ -1,5 +1,10 @@
 # Nouveautés
 
+## 4.2
+
+- Musique : YouTube Music, Spotify et Deezer apparaissent même s'ils ne sont pas installés, avec un bouton pour le faire
+- Le bouton lecture ouvre l'appli choisie quand rien n'est lancé
+
 ## 4.1
 
 - Soie devient le thème principal

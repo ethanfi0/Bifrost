@@ -1,13 +1,11 @@
 {
-  "code": 23,
-  "nom": "4.1",
-  "url": "https://github.com/ethanfi0/Bifrost/raw/3693757f87d11cef73bec0c97f090d3eb09d8bdb/Bifrost.apk",
-  "sha256": "0f7eaaa05531f03dc42af41e340fc6e047d06f083470cad386a83aa1ef40c41a",
+  "code": 24,
+  "nom": "4.2",
+  "url": "https://github.com/ethanfi0/Bifrost/raw/42daf0002c32730508e5316ac1b14e6ccd81d9a3/Bifrost.apk",
+  "sha256": "c4cdc0cef9d213a4921575e8c7f94abb1012e52a962d6369a409f884ac3c9b27",
   "taille": 55015684,
   "notes": [
-    "Soie devient le thème principal",
-    "Le menu de gauche s'organise : déplace, retire ou ajoute ce que tu veux",
-    "À la voix, « lance » suivi du nom démarre le jeu tout de suite. Garde Share appuyé pour parler",
-    "Des réglages rangés par catégories, au lieu d'une longue liste"
+    "Musique : YouTube Music, Spotify et Deezer apparaissent même s'ils ne sont pas installés, avec un bouton pour le faire",
+    "Le bouton lecture ouvre l'appli choisie quand rien n'est lancé"
   ]
 }
