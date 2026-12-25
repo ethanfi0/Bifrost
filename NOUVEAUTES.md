@@ -1,5 +1,12 @@
 # Nouveautés
 
+## 4.1
+
+- Soie devient le thème principal
+- Le menu de gauche s'organise : déplace, retire ou ajoute ce que tu veux
+- À la voix, « lance » suivi du nom démarre le jeu tout de suite. Garde Share appuyé pour parler
+- Des réglages rangés par catégories, au lieu d'une longue liste
+
 ## 4.0
 
 - Ton téléphone devient la télécommande : manette, souris et clavier, sans rien installer
