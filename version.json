@@ -1,11 +1,12 @@
 {
-  "code": 24,
-  "nom": "4.2",
-  "url": "https://github.com/ethanfi0/Bifrost/raw/42daf0002c32730508e5316ac1b14e6ccd81d9a3/Bifrost.apk",
-  "sha256": "c4cdc0cef9d213a4921575e8c7f94abb1012e52a962d6369a409f884ac3c9b27",
+  "code": 25,
+  "nom": "4.3",
+  "url": "https://github.com/ethanfi0/Bifrost/raw/7ed6cc9a98753aa6fc09e6228963ac21ea4cd323/Bifrost.apk",
+  "sha256": "3452cdaa7269a268e2994684aa289c67c125cb79d3d5086c938ff7737c239baa",
   "taille": 55015684,
   "notes": [
-    "Musique : YouTube Music, Spotify et Deezer apparaissent même s'ils ne sont pas installés, avec un bouton pour le faire",
-    "Le bouton lecture ouvre l'appli choisie quand rien n'est lancé"
+    "Menu rapide redessiné : de vraies icônes en haut, le volume juste en dessous",
+    "Le téléphone passe en premier dans le menu rapide, et a sa propre catégorie dans les réglages",
+    "Une icône en haut de l'écran montre quand un téléphone est relié"
   ]
 }

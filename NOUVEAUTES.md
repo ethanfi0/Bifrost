@@ -1,5 +1,11 @@
 # Nouveautés
 
+## 4.3
+
+- Menu rapide redessiné : de vraies icônes en haut, le volume juste en dessous
+- Le téléphone passe en premier dans le menu rapide, et a sa propre catégorie dans les réglages
+- Une icône en haut de l'écran montre quand un téléphone est relié
+
 ## 4.2
 
 - Musique : YouTube Music, Spotify et Deezer apparaissent même s'ils ne sont pas installés, avec un bouton pour le faire
