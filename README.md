@@ -2,14 +2,14 @@
 
 # Bifrost
 
-Un accueil façon console de salon pour l'AYN Thor branchée à la télé, piloté à la manette.
+L'accueil qui transforme l'AYN Thor en console de salon : tous tes jeux sur la télé, à la manette.
 
 ## Installer
 
 1. Télécharge [`Bifrost.apk`](https://github.com/ethanfi0/Bifrost/raw/main/Bifrost.apk).
 2. Ouvre le fichier sur la Thor.
 
-Ensuite, Bifrost se met à jour tout seul : il lit [`version.json`](version.json), télécharge la nouvelle version, vérifie son empreinte et sa signature, puis te propose de l'installer.
+Les mises à jour sont ensuite proposées directement dans Bifrost. Chaque version est vérifiée avant d'être installée.
 
 Les changements de chaque version sont dans [`NOUVEAUTES.md`](NOUVEAUTES.md).
 
