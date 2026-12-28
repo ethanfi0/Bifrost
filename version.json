@@ -1,10 +1,11 @@
 {
-  "code": 33,
-  "nom": "4.6.5",
-  "url": "https://github.com/ethanfi0/Bifrost/raw/af13ea96966d9bac4c9deb9d69a6ac67bc40d0c1/Bifrost.apk",
-  "sha256": "9f0f9f5fff043724e8f4b680368f900fbc24f1b4960dfca8ebac616c59126629",
+  "code": 34,
+  "nom": "4.6.6",
+  "url": "https://github.com/ethanfi0/Bifrost/raw/4858f50deb5be791e911624ce3e8f1d78f0e88e4/Bifrost.apk",
+  "sha256": "fc030d4d641a4cd78066b2ac3eae7b1c57fef03aa2eb3fcf5e9d7e6bbba9d609",
   "taille": 55065254,
   "notes": [
-    "Manette sur téléphone, lettres « Nintendo » : A valide et B revient en arrière, comme sur une vraie manette Nintendo. X et Y sont inversés aussi"
+    "Manette sur téléphone : nouveau modèle « Mario Kart 8 », pensé pour l'accélération automatique. Il est dans « = », Liste des manettes",
+    "L1 depuis « Jouer » mène directement à « Réglages », et R1 depuis « Réglages » revient à « Jouer »"
   ]
 }

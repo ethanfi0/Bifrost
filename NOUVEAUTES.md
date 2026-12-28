@@ -1,5 +1,10 @@
 # Nouveautés
 
+## 4.6.6
+
+- Manette sur téléphone : nouveau modèle « Mario Kart 8 », pensé pour l'accélération automatique. Il est dans « = », Liste des manettes
+- L1 depuis « Jouer » mène directement à « Réglages », et R1 depuis « Réglages » revient à « Jouer »
+
 ## 4.6.5
 
 - Manette sur téléphone, lettres « Nintendo » : A valide et B revient en arrière, comme sur une vraie manette Nintendo. X et Y sont inversés aussi
