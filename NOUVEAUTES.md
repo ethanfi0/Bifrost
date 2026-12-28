@@ -1,5 +1,10 @@
 # Nouveautés
 
+## 4.6.8
+
+- Manette « Combat » revue : grosses flèches, six boutons d'attaque serrés pour les combos, L et ZL au-dessus
+- Nouvelle manette « Party » : un joystick et trois gros boutons, idéale pour les invités
+
 ## 4.6.7
 
 - Manettes sur téléphone : elles ont maintenant leur propre service, séparé de l'affichage de Bifrost, pour rester connectées quand un jeu se lance

@@ -1,12 +1,11 @@
 {
-  "code": 35,
-  "nom": "4.6.7",
-  "url": "https://github.com/ethanfi0/Bifrost/raw/dc136c414108579bf763deaff180fbf459598635/Bifrost.apk",
-  "sha256": "d5af160f601b402ba72dcfdc3745cc7d8dd3afd3cdcaf0e1c6e0e4fcea85952b",
+  "code": 36,
+  "nom": "4.6.8",
+  "url": "https://github.com/ethanfi0/Bifrost/raw/fe6733d0fcd1396125ccbe4fb0ec294b9e9af839/Bifrost.apk",
+  "sha256": "a01f627d191c10739db780886e023583eb3c03aaadba677ef90500653ffe0ffa",
   "taille": 55073446,
   "notes": [
-    "Manettes sur téléphone : elles ont maintenant leur propre service, séparé de l'affichage de Bifrost, pour rester connectées quand un jeu se lance",
-    "En cas de coupure, elles se relancent toutes seules et chaque joueur retrouve sa place, sans que le jeu perde les manettes",
-    "Passage du Wi-Fi de la maison à celui de la Thor : les téléphones déjà reliés se reconnectent d'eux-mêmes"
+    "Manette « Combat » revue : grosses flèches, six boutons d'attaque serrés pour les combos, L et ZL au-dessus",
+    "Nouvelle manette « Party » : un joystick et trois gros boutons, idéale pour les invités"
   ]
 }
