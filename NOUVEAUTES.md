@@ -1,5 +1,14 @@
 # Nouveautés
 
+## 4.6.1
+
+- Manette sur téléphone : nouvelle disposition par défaut à l'horizontale, celle d'Ethan. L'ancienne reste dans « Mes manettes », sous le nom « Avec les flèches »
+- Une touche dans le menu échange le joystick gauche et les flèches, selon le jeu
+- Le bouton du menu et la barre de modification se placent là où il n'y a aucune touche : tout est atteignable, même Select et Start
+- iPhone : la manette n'est plus décalée sur le côté
+- iPhone : le menu explique comment enlever les barres du navigateur, en gardant ton prénom et tes touches
+- « Vue » s'appelle maintenant Select, et la croix a la même taille que les autres signes
+
 ## 4.6
 
 - Nouveau : les téléphones deviennent des manettes pour tes jeux. On vise un carré, rien à installer, jusqu'à 8 téléphones

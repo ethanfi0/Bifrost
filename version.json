@@ -1,15 +1,15 @@
 {
-  "code": 28,
-  "nom": "4.6",
-  "url": "https://github.com/ethanfi0/Bifrost/raw/a716ac67ef4d06d351700538d0ab525f8fdcd185/Bifrost.apk",
-  "sha256": "955d42fa3f1996ce005760d4d384d2dccde178cb36c77f37cee7a1739a1649ef",
+  "code": 29,
+  "nom": "4.6.1",
+  "url": "https://github.com/ethanfi0/Bifrost/raw/6748dd58fe82584d5a7e9e4c02d576cfe12a90d2/Bifrost.apk",
+  "sha256": "63089baf8ed15bf80ffbf8f33c96a8b1870c1ef00ba54ebaf036ef88d59a884c",
   "taille": 55065254,
   "notes": [
-    "Nouveau : les téléphones deviennent des manettes pour tes jeux. On vise un carré, rien à installer, jusqu'à 8 téléphones",
-    "Chacun règle la sienne : place et taille des touches, joystick ou flèches, volant, turbo, plusieurs touches en une",
-    "Sans vraie manette, le premier téléphone devient la manette 1 et pilote aussi Bifrost",
-    "Un ami peut rejoindre en pleine partie : menu PS, « Manettes sur téléphone »",
-    "Pas de box ? La Thor peut créer son propre Wi-Fi",
-    "Nouvel onglet « Outils » : manettes, télécommande, envoi de fichiers, musique et recherche à la voix au même endroit"
+    "Manette sur téléphone : nouvelle disposition par défaut à l'horizontale, celle d'Ethan. L'ancienne reste dans « Mes manettes », sous le nom « Avec les flèches »",
+    "Une touche dans le menu échange le joystick gauche et les flèches, selon le jeu",
+    "Le bouton du menu et la barre de modification se placent là où il n'y a aucune touche : tout est atteignable, même Select et Start",
+    "iPhone : la manette n'est plus décalée sur le côté",
+    "iPhone : le menu explique comment enlever les barres du navigateur, en gardant ton prénom et tes touches",
+    "« Vue » s'appelle maintenant Select, et la croix a la même taille que les autres signes"
   ]
 }
