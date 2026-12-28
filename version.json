@@ -1,13 +1,13 @@
 {
-  "code": 31,
-  "nom": "4.6.3",
-  "url": "https://github.com/ethanfi0/Bifrost/raw/fb6ea8f608355a9a476d5741afb6ce92337304ef/Bifrost.apk",
-  "sha256": "40b394df69ec28ce009e6f1e55906d4ab75acdb54a48e41c73288f5b102493ec",
+  "code": 32,
+  "nom": "4.6.4",
+  "url": "https://github.com/ethanfi0/Bifrost/raw/2b73fbda971fe2493bf9308239b2b9af9c4d8b89/Bifrost.apk",
+  "sha256": "410034bd3c0851f91aec18de32043faad284f0725a167dd602b4568e004ac86a",
   "taille": 55065254,
   "notes": [
-    "L'onglet « Jeux » disparaît, il faisait doublon : tous tes jeux sont dans « Jouer », avec les favoris et chaque console à gauche",
-    "Pour les voir en grille ou les trier : Options, puis « Affichage » ou « Trier par »",
-    "Textes de Bifrost relus et réécrits, plus clairs partout",
-    "Manette sur téléphone : les boutons s'appellent maintenant Xbox, Nintendo ou PlayStation"
+    "Manette sur téléphone : la manette avec joysticks et flèches redevient celle de départ",
+    "L'autre disposition, sans flèches, est dans « = », Liste des manettes, « Deux joysticks »",
+    "Menu de la manette : la liste des manettes est à côté de « Menu Bifrost », et « Modifier ma manette » juste en dessous",
+    "Lettres « PlayStation » : croix bleue, rond rouge, carré rose et triangle vert"
   ]
 }

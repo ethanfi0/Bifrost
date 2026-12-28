@@ -1,5 +1,12 @@
 # Nouveautés
 
+## 4.6.4
+
+- Manette sur téléphone : la manette avec joysticks et flèches redevient celle de départ
+- L'autre disposition, sans flèches, est dans « = », Liste des manettes, « Deux joysticks »
+- Menu de la manette : la liste des manettes est à côté de « Menu Bifrost », et « Modifier ma manette » juste en dessous
+- Lettres « PlayStation » : croix bleue, rond rouge, carré rose et triangle vert
+
 ## 4.6.3
 
 - L'onglet « Jeux » disparaît, il faisait doublon : tous tes jeux sont dans « Jouer », avec les favoris et chaque console à gauche
