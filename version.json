@@ -1,13 +1,10 @@
 {
-  "code": 32,
-  "nom": "4.6.4",
-  "url": "https://github.com/ethanfi0/Bifrost/raw/2b73fbda971fe2493bf9308239b2b9af9c4d8b89/Bifrost.apk",
-  "sha256": "410034bd3c0851f91aec18de32043faad284f0725a167dd602b4568e004ac86a",
+  "code": 33,
+  "nom": "4.6.5",
+  "url": "https://github.com/ethanfi0/Bifrost/raw/af13ea96966d9bac4c9deb9d69a6ac67bc40d0c1/Bifrost.apk",
+  "sha256": "9f0f9f5fff043724e8f4b680368f900fbc24f1b4960dfca8ebac616c59126629",
   "taille": 55065254,
   "notes": [
-    "Manette sur téléphone : la manette avec joysticks et flèches redevient celle de départ",
-    "L'autre disposition, sans flèches, est dans « = », Liste des manettes, « Deux joysticks »",
-    "Menu de la manette : la liste des manettes est à côté de « Menu Bifrost », et « Modifier ma manette » juste en dessous",
-    "Lettres « PlayStation » : croix bleue, rond rouge, carré rose et triangle vert"
+    "Manette sur téléphone, lettres « Nintendo » : A valide et B revient en arrière, comme sur une vraie manette Nintendo. X et Y sont inversés aussi"
   ]
 }

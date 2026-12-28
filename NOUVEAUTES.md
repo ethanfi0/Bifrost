@@ -1,5 +1,9 @@
 # Nouveautés
 
+## 4.6.5
+
+- Manette sur téléphone, lettres « Nintendo » : A valide et B revient en arrière, comme sur une vraie manette Nintendo. X et Y sont inversés aussi
+
 ## 4.6.4
 
 - Manette sur téléphone : la manette avec joysticks et flèches redevient celle de départ
