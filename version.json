@@ -1,15 +1,11 @@
 {
-  "code": 29,
-  "nom": "4.6.1",
-  "url": "https://github.com/ethanfi0/Bifrost/raw/6748dd58fe82584d5a7e9e4c02d576cfe12a90d2/Bifrost.apk",
-  "sha256": "63089baf8ed15bf80ffbf8f33c96a8b1870c1ef00ba54ebaf036ef88d59a884c",
+  "code": 30,
+  "nom": "4.6.2",
+  "url": "https://github.com/ethanfi0/Bifrost/raw/ce4f367743ad5bd761cff9543d71ee2e946c667e/Bifrost.apk",
+  "sha256": "a2b0234e2633f61eef613ec45df823393c8e293772b9b4b362fada1a994066fd",
   "taille": 55065254,
   "notes": [
-    "Manette sur téléphone : nouvelle disposition par défaut à l'horizontale, celle d'Ethan. L'ancienne reste dans « Mes manettes », sous le nom « Avec les flèches »",
-    "Une touche dans le menu échange le joystick gauche et les flèches, selon le jeu",
-    "Le bouton du menu et la barre de modification se placent là où il n'y a aucune touche : tout est atteignable, même Select et Start",
-    "iPhone : la manette n'est plus décalée sur le côté",
-    "iPhone : le menu explique comment enlever les barres du navigateur, en gardant ton prénom et tes touches",
-    "« Vue » s'appelle maintenant Select, et la croix a la même taille que les autres signes"
+    "L'heure n'est plus coupée en haut à droite : la barre se resserre toute seule quand il y a beaucoup de choses à afficher",
+    "Une nouvelle version apparaît tout de suite quand tu appuies sur « Chercher une mise à jour »"
   ]
 }

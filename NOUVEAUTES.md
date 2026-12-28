@@ -1,5 +1,10 @@
 # Nouveautés
 
+## 4.6.2
+
+- L'heure n'est plus coupée en haut à droite : la barre se resserre toute seule quand il y a beaucoup de choses à afficher
+- Une nouvelle version apparaît tout de suite quand tu appuies sur « Chercher une mise à jour »
+
 ## 4.6.1
 
 - Manette sur téléphone : nouvelle disposition par défaut à l'horizontale, celle d'Ethan. L'ancienne reste dans « Mes manettes », sous le nom « Avec les flèches »
