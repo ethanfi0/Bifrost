@@ -1,11 +1,13 @@
 {
-  "code": 30,
-  "nom": "4.6.2",
-  "url": "https://github.com/ethanfi0/Bifrost/raw/ce4f367743ad5bd761cff9543d71ee2e946c667e/Bifrost.apk",
-  "sha256": "a2b0234e2633f61eef613ec45df823393c8e293772b9b4b362fada1a994066fd",
+  "code": 31,
+  "nom": "4.6.3",
+  "url": "https://github.com/ethanfi0/Bifrost/raw/fb6ea8f608355a9a476d5741afb6ce92337304ef/Bifrost.apk",
+  "sha256": "40b394df69ec28ce009e6f1e55906d4ab75acdb54a48e41c73288f5b102493ec",
   "taille": 55065254,
   "notes": [
-    "L'heure n'est plus coupée en haut à droite : la barre se resserre toute seule quand il y a beaucoup de choses à afficher",
-    "Une nouvelle version apparaît tout de suite quand tu appuies sur « Chercher une mise à jour »"
+    "L'onglet « Jeux » disparaît, il faisait doublon : tous tes jeux sont dans « Jouer », avec les favoris et chaque console à gauche",
+    "Pour les voir en grille ou les trier : Options, puis « Affichage » ou « Trier par »",
+    "Textes de Bifrost relus et réécrits, plus clairs partout",
+    "Manette sur téléphone : les boutons s'appellent maintenant Xbox, Nintendo ou PlayStation"
   ]
 }

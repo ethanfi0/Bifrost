@@ -1,5 +1,12 @@
 # Nouveautés
 
+## 4.6.3
+
+- L'onglet « Jeux » disparaît, il faisait doublon : tous tes jeux sont dans « Jouer », avec les favoris et chaque console à gauche
+- Pour les voir en grille ou les trier : Options, puis « Affichage » ou « Trier par »
+- Textes de Bifrost relus et réécrits, plus clairs partout
+- Manette sur téléphone : les boutons s'appellent maintenant Xbox, Nintendo ou PlayStation
+
 ## 4.6.2
 
 - L'heure n'est plus coupée en haut à droite : la barre se resserre toute seule quand il y a beaucoup de choses à afficher
