@@ -1,5 +1,14 @@
 # Nouveautés
 
+## 4.6
+
+- Nouveau : les téléphones deviennent des manettes pour tes jeux. On vise un carré, rien à installer, jusqu'à 8 téléphones
+- Chacun règle la sienne : place et taille des touches, joystick ou flèches, volant, turbo, plusieurs touches en une
+- Sans vraie manette, le premier téléphone devient la manette 1 et pilote aussi Bifrost
+- Un ami peut rejoindre en pleine partie : menu PS, « Manettes sur téléphone »
+- Pas de box ? La Thor peut créer son propre Wi-Fi
+- Nouvel onglet « Outils » : manettes, télécommande, envoi de fichiers, musique et recherche à la voix au même endroit
+
 ## 4.5
 
 - Style Soie : tes jeux peuvent s'afficher en grille, pour en voir beaucoup d'un coup

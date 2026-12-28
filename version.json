@@ -1,15 +1,15 @@
 {
-  "code": 27,
-  "nom": "4.5",
-  "url": "https://github.com/ethanfi0/Bifrost/raw/29270506e6b7df1cbef636cf8224c5dcd2155683/Bifrost.apk",
-  "sha256": "fc5c25e03e117398f2174e151c67deb48ba3a2491706ee35481687a24b56d0b5",
-  "taille": 55023876,
+  "code": 28,
+  "nom": "4.6",
+  "url": "https://github.com/ethanfi0/Bifrost/raw/a716ac67ef4d06d351700538d0ab525f8fdcd185/Bifrost.apk",
+  "sha256": "955d42fa3f1996ce005760d4d384d2dccde178cb36c77f37cee7a1739a1649ef",
+  "taille": 55065254,
   "notes": [
-    "Style Soie : tes jeux peuvent s'afficher en grille, pour en voir beaucoup d'un coup",
-    "Trois tailles au choix, Grille, Mur et Mosaïque : appuie sur Options, puis « Affichage »",
-    "Dans une grille, va tout à gauche pour passer vite d'une console à l'autre",
-    "La grille s'adapte à la forme des jaquettes de chaque console",
-    "Les boutons affichés suivent ce que tu tiens : A, B, X, Y avec la Thor, croix et rond avec une manette PlayStation",
-    "Tu peux aussi les choisir toi-même : Réglages, Manette, « Boutons affichés »"
+    "Nouveau : les téléphones deviennent des manettes pour tes jeux. On vise un carré, rien à installer, jusqu'à 8 téléphones",
+    "Chacun règle la sienne : place et taille des touches, joystick ou flèches, volant, turbo, plusieurs touches en une",
+    "Sans vraie manette, le premier téléphone devient la manette 1 et pilote aussi Bifrost",
+    "Un ami peut rejoindre en pleine partie : menu PS, « Manettes sur téléphone »",
+    "Pas de box ? La Thor peut créer son propre Wi-Fi",
+    "Nouvel onglet « Outils » : manettes, télécommande, envoi de fichiers, musique et recherche à la voix au même endroit"
   ]
 }
