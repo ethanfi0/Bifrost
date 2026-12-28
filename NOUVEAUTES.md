@@ -1,5 +1,11 @@
 # Nouveautés
 
+## 4.6.7
+
+- Manettes sur téléphone : elles ont maintenant leur propre service, séparé de l'affichage de Bifrost, pour rester connectées quand un jeu se lance
+- En cas de coupure, elles se relancent toutes seules et chaque joueur retrouve sa place, sans que le jeu perde les manettes
+- Passage du Wi-Fi de la maison à celui de la Thor : les téléphones déjà reliés se reconnectent d'eux-mêmes
+
 ## 4.6.6
 
 - Manette sur téléphone : nouveau modèle « Mario Kart 8 », pensé pour l'accélération automatique. Il est dans « = », Liste des manettes

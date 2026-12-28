@@ -1,11 +1,12 @@
 {
-  "code": 34,
-  "nom": "4.6.6",
-  "url": "https://github.com/ethanfi0/Bifrost/raw/4858f50deb5be791e911624ce3e8f1d78f0e88e4/Bifrost.apk",
-  "sha256": "fc030d4d641a4cd78066b2ac3eae7b1c57fef03aa2eb3fcf5e9d7e6bbba9d609",
-  "taille": 55065254,
+  "code": 35,
+  "nom": "4.6.7",
+  "url": "https://github.com/ethanfi0/Bifrost/raw/dc136c414108579bf763deaff180fbf459598635/Bifrost.apk",
+  "sha256": "d5af160f601b402ba72dcfdc3745cc7d8dd3afd3cdcaf0e1c6e0e4fcea85952b",
+  "taille": 55073446,
   "notes": [
-    "Manette sur téléphone : nouveau modèle « Mario Kart 8 », pensé pour l'accélération automatique. Il est dans « = », Liste des manettes",
-    "L1 depuis « Jouer » mène directement à « Réglages », et R1 depuis « Réglages » revient à « Jouer »"
+    "Manettes sur téléphone : elles ont maintenant leur propre service, séparé de l'affichage de Bifrost, pour rester connectées quand un jeu se lance",
+    "En cas de coupure, elles se relancent toutes seules et chaque joueur retrouve sa place, sans que le jeu perde les manettes",
+    "Passage du Wi-Fi de la maison à celui de la Thor : les téléphones déjà reliés se reconnectent d'eux-mêmes"
   ]
 }
