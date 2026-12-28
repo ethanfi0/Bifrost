@@ -1,16 +1,15 @@
 {
-  "code": 26,
-  "nom": "4.4",
-  "url": "https://github.com/ethanfi0/Bifrost/raw/3c82ce50e121d02c450c7da64fa0eb5bf5758c8c/Bifrost.apk",
-  "sha256": "2e27466a284dd01c8fc465b17522cb1ffdc0f1f032ebe873e1d5a4032ef24f28",
-  "taille": 55019780,
+  "code": 27,
+  "nom": "4.5",
+  "url": "https://github.com/ethanfi0/Bifrost/raw/29270506e6b7df1cbef636cf8224c5dcd2155683/Bifrost.apk",
+  "sha256": "fc5c25e03e117398f2174e151c67deb48ba3a2491706ee35481687a24b56d0b5",
+  "taille": 55023876,
   "notes": [
-    "Les jeux ajoutés à la carte SD ou à la mémoire apparaissent tout seuls",
-    "Corrigé : la sélection qui disparaissait après « Mon avancement » dans les options d'un jeu",
-    "Corrigé : le menu qui continuait à défiler tout seul après un lancement",
-    "Les jaquettes de l'onglet Jeux sont chargées avant d'arriver à l'écran",
-    "La mise à jour attend que tu ne touches plus la manette pour se proposer",
-    "Les rappels de boutons restent lisibles partout, et on peut les toucher du doigt",
-    "Titres trop longs, recherche, bilan et page « Régler la Thor » remis au propre"
+    "Style Soie : tes jeux peuvent s'afficher en grille, pour en voir beaucoup d'un coup",
+    "Trois tailles au choix, Grille, Mur et Mosaïque : appuie sur Options, puis « Affichage »",
+    "Dans une grille, va tout à gauche pour passer vite d'une console à l'autre",
+    "La grille s'adapte à la forme des jaquettes de chaque console",
+    "Les boutons affichés suivent ce que tu tiens : A, B, X, Y avec la Thor, croix et rond avec une manette PlayStation",
+    "Tu peux aussi les choisir toi-même : Réglages, Manette, « Boutons affichés »"
   ]
 }

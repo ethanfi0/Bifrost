@@ -1,5 +1,14 @@
 # Nouveautés
 
+## 4.5
+
+- Style Soie : tes jeux peuvent s'afficher en grille, pour en voir beaucoup d'un coup
+- Trois tailles au choix, Grille, Mur et Mosaïque : appuie sur Options, puis « Affichage »
+- Dans une grille, va tout à gauche pour passer vite d'une console à l'autre
+- La grille s'adapte à la forme des jaquettes de chaque console
+- Les boutons affichés suivent ce que tu tiens : A, B, X, Y avec la Thor, croix et rond avec une manette PlayStation
+- Tu peux aussi les choisir toi-même : Réglages, Manette, « Boutons affichés »
+
 ## 4.4
 
 - Les jeux ajoutés à la carte SD ou à la mémoire apparaissent tout seuls
